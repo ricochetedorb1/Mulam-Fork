@@ -1,0 +1,41 @@
+# Build output and IDE state
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+*.pdb
+*.log
+*.binlog
+
+# Local snapshots and investigation artifacts
+/MalumMenu-3.3.0-release/
+/archive/
+/*-search.txt
+
+# Local game binaries and packages
+/*.dll
+/*.zip
+*.nupkg
+*.snupkg
+
+# Local configuration, credentials, and keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Common caches and generated packages
+node_modules/
+packages/
+TestResults/
+
+# Local backup files
+*.bak
