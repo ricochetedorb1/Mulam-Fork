@@ -4,6 +4,9 @@ MulamFork is a community fork of MalumMenu v3.4.0 for Among Us. It is a C# mod b
 
 **Credit:** Forked from [MalumMenu](https://github.com/scp222thj/MalumMenu) v3.4.0 by RicochetedOrb and its contributors. The upstream authors retain their respective attribution. MulamFork is not affiliated with or endorsed by Innersloth.
 
+## Discord
+-You can join the Discord server here, where you can interact with the community and drop suggestions or point out bugs. https://discord.gg/eJVM9BwTE8
+
 ## Requirements
 
 - Windows
